@@ -544,11 +544,6 @@ file = "mods/createbionics-2.5.1.jar"
 hash = "ed0d8e66646e9037a0c3b3f5030a76c18aa73b523e86fa6db976c336c308ddf7"
 
 [[files]]
-file = "mods/createloconautics.pw.toml"
-hash = "16637e57dc2af246ba3a1ff1c2142639aa024cda15ff6f3c12fee2adf7fee679"
-metafile = true
-
-[[files]]
 file = "mods/cryonicconfig.pw.toml"
 hash = "eae581f5bad381846ee73f31f511b91188da20579f2d42f90d828cf8c43bd248"
 metafile = true
