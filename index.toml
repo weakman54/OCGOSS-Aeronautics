@@ -878,9 +878,8 @@ hash = "e06a9a886181277591baeb9e82b484bd6204fe3aec0ffc8781bb05bb11b4d1a9"
 metafile = true
 
 [[files]]
-file = "mods/loconautics.pw.toml"
-hash = "310b6b4073500a52c4f5162d6808b8e3153b1d48de665782e7adfedc88985e9b"
-metafile = true
+file = "mods/loconautics-0.1.5BETA.jar"
+hash = "95f72a655d4e89b3ddf7a1df6c47b5142f02b7f026f88c9ac3d5d65308a98329"
 
 [[files]]
 file = "mods/lootr.pw.toml"
@@ -1134,7 +1133,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "b09f7819bbd22c2cc6a70601295721cb3bee6d830ca2f51fdacb50de519596e8"
+hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
 metafile = true
 
 [[files]]
