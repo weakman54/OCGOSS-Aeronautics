@@ -1,13 +1,13 @@
 name = "BetterEnd Neoforge"
-filename = "BetterEnd-21.0.35.jar"
+filename = "BetterEnd-21.0.42.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/IcERKldh/versions/EGvZ3oiw/BetterEnd-21.0.35.jar"
+url = "https://cdn.modrinth.com/data/IcERKldh/versions/dOFc0c2U/BetterEnd-21.0.42.jar"
 hash-format = "sha512"
-hash = "267dbaf2ea47f5cedcce96185fa720d857cced9e659473a324a973d2ecd19299a25e98adbdf0cec799006da36eefd6667c66956e239cbeddc4c0f803264ed701"
+hash = "946d94e47582a6ae3c4ae4c7841f09929211b109775b058656e591ab3721dddc4452a24966e1b82c1f3a352371045d16ba71ee46b2857a0071600e126c4123e7"
 
 [update]
 [update.modrinth]
 mod-id = "IcERKldh"
-version = "EGvZ3oiw"
+version = "dOFc0c2U"
