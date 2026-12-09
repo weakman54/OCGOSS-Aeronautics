@@ -203,7 +203,7 @@ metafile = true
 
 [[files]]
 file = "mods/bclib-neoforge.pw.toml"
-hash = "e9d3a35de86ee3896a01257fd5f0f31ae3934db5fa329aefa3e56ebdfef5a7a6"
+hash = "7d73242efa4a92456854035d6f5222465be5df91841c6d01a0086e5c7650361a"
 metafile = true
 
 [[files]]
