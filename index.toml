@@ -1288,10 +1288,10 @@ metafile = true
 
 [[files]]
 file = "mods/worldweaver-neoforge.pw.toml"
-hash = "3eec79641f91bbfa2d9bc44ba0b445c76475241459b1a7e1797326d3aeb7798a"
+hash = "3292939039140e1be31a728805fbace3aa3e92103aa5ae04caa31c5c00ece824"
 metafile = true
 
 [[files]]
 file = "mods/wunderlib-neoforge.pw.toml"
-hash = "be9540e46f1fb23ecc35d79b468480558924c518f759e46783f9d9de68b772f3"
+hash = "9a8db0fdc690320ccf463096126504c5b124440781eceff91781fa174bff2886"
 metafile = true
